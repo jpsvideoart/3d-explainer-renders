@@ -1,0 +1,997 @@
+[
+ {
+  "text": "If",
+  "startMs": 120,
+  "endMs": 280
+ },
+ {
+  "text": "you",
+  "startMs": 280,
+  "endMs": 400
+ },
+ {
+  "text": "want",
+  "startMs": 400,
+  "endMs": 520
+ },
+ {
+  "text": "to",
+  "startMs": 520,
+  "endMs": 700
+ },
+ {
+  "text": "hold",
+  "startMs": 700,
+  "endMs": 960
+ },
+ {
+  "text": "back",
+  "startMs": 960,
+  "endMs": 1160
+ },
+ {
+  "text": "a",
+  "startMs": 1160,
+  "endMs": 1420
+ },
+ {
+  "text": "whole",
+  "startMs": 1420,
+  "endMs": 1780
+ },
+ {
+  "text": "river,",
+  "startMs": 1780,
+  "endMs": 2220
+ },
+ {
+  "text": "you",
+  "startMs": 2220,
+  "endMs": 2420
+ },
+ {
+  "text": "could",
+  "startMs": 2420,
+  "endMs": 2660
+ },
+ {
+  "text": "just",
+  "startMs": 2660,
+  "endMs": 3160
+ },
+ {
+  "text": "stack",
+  "startMs": 3160,
+  "endMs": 3480
+ },
+ {
+  "text": "stones",
+  "startMs": 3480,
+  "endMs": 3800
+ },
+ {
+  "text": "across",
+  "startMs": 3800,
+  "endMs": 4000
+ },
+ {
+  "text": "the",
+  "startMs": 4000,
+  "endMs": 4260
+ },
+ {
+  "text": "valley.",
+  "startMs": 4260,
+  "endMs": 4640
+ },
+ {
+  "text": "But",
+  "startMs": 4800,
+  "endMs": 4920
+ },
+ {
+  "text": "the",
+  "startMs": 4920,
+  "endMs": 5180
+ },
+ {
+  "text": "water",
+  "startMs": 5180,
+  "endMs": 5460
+ },
+ {
+  "text": "pours",
+  "startMs": 5460,
+  "endMs": 6000
+ },
+ {
+  "text": "straight",
+  "startMs": 6000,
+  "endMs": 6260
+ },
+ {
+  "text": "through",
+  "startMs": 6260,
+  "endMs": 6400
+ },
+ {
+  "text": "the",
+  "startMs": 6400,
+  "endMs": 6660
+ },
+ {
+  "text": "gaps.",
+  "startMs": 6660,
+  "endMs": 7160
+ },
+ {
+  "text": "So",
+  "startMs": 7240,
+  "endMs": 7360
+ },
+ {
+  "text": "you",
+  "startMs": 7360,
+  "endMs": 7500
+ },
+ {
+  "text": "fill",
+  "startMs": 7500,
+  "endMs": 7660
+ },
+ {
+  "text": "the",
+  "startMs": 7660,
+  "endMs": 7840
+ },
+ {
+  "text": "gaps",
+  "startMs": 7840,
+  "endMs": 8080
+ },
+ {
+  "text": "with",
+  "startMs": 8080,
+  "endMs": 8380
+ },
+ {
+  "text": "clay",
+  "startMs": 8380,
+  "endMs": 8700
+ },
+ {
+  "text": "and",
+  "startMs": 8700,
+  "endMs": 9000
+ },
+ {
+  "text": "seal",
+  "startMs": 9000,
+  "endMs": 9200
+ },
+ {
+  "text": "the",
+  "startMs": 9200,
+  "endMs": 9460
+ },
+ {
+  "text": "wall.",
+  "startMs": 9460,
+  "endMs": 10000
+ },
+ {
+  "text": "Now",
+  "startMs": 10340,
+  "endMs": 10640
+ },
+ {
+  "text": "the",
+  "startMs": 10640,
+  "endMs": 10840
+ },
+ {
+  "text": "water",
+  "startMs": 10840,
+  "endMs": 11240
+ },
+ {
+  "text": "stops",
+  "startMs": 11240,
+  "endMs": 11660
+ },
+ {
+  "text": "and",
+  "startMs": 11660,
+  "endMs": 12140
+ },
+ {
+  "text": "rises",
+  "startMs": 12140,
+  "endMs": 12540
+ },
+ {
+  "text": "into",
+  "startMs": 12540,
+  "endMs": 12680
+ },
+ {
+  "text": "a",
+  "startMs": 12680,
+  "endMs": 12900
+ },
+ {
+  "text": "deep",
+  "startMs": 12900,
+  "endMs": 13220
+ },
+ {
+  "text": "lake.",
+  "startMs": 13220,
+  "endMs": 13760
+ },
+ {
+  "text": "But",
+  "startMs": 13920,
+  "endMs": 14180
+ },
+ {
+  "text": "deep",
+  "startMs": 14180,
+  "endMs": 14540
+ },
+ {
+  "text": "water",
+  "startMs": 14540,
+  "endMs": 14920
+ },
+ {
+  "text": "pushes",
+  "startMs": 14920,
+  "endMs": 15320
+ },
+ {
+  "text": "hard,",
+  "startMs": 15320,
+  "endMs": 15640
+ },
+ {
+  "text": "and",
+  "startMs": 15740,
+  "endMs": 15840
+ },
+ {
+  "text": "the",
+  "startMs": 15840,
+  "endMs": 16100
+ },
+ {
+  "text": "whole",
+  "startMs": 16100,
+  "endMs": 16420
+ },
+ {
+  "text": "stone",
+  "startMs": 16420,
+  "endMs": 16780
+ },
+ {
+  "text": "wall",
+  "startMs": 16780,
+  "endMs": 17200
+ },
+ {
+  "text": "slides",
+  "startMs": 17200,
+  "endMs": 17660
+ },
+ {
+  "text": "forward.",
+  "startMs": 17660,
+  "endMs": 18180
+ },
+ {
+  "text": "So",
+  "startMs": 18360,
+  "endMs": 18500
+ },
+ {
+  "text": "you",
+  "startMs": 18500,
+  "endMs": 18860
+ },
+ {
+  "text": "rebuild",
+  "startMs": 18860,
+  "endMs": 19060
+ },
+ {
+  "text": "it",
+  "startMs": 19060,
+  "endMs": 19300
+ },
+ {
+  "text": "in",
+  "startMs": 19300,
+  "endMs": 19560
+ },
+ {
+  "text": "thick",
+  "startMs": 19560,
+  "endMs": 20140
+ },
+ {
+  "text": "concrete,",
+  "startMs": 20140,
+  "endMs": 20480
+ },
+ {
+  "text": "wider",
+  "startMs": 20740,
+  "endMs": 20920
+ },
+ {
+  "text": "at",
+  "startMs": 20920,
+  "endMs": 21040
+ },
+ {
+  "text": "the",
+  "startMs": 21040,
+  "endMs": 21280
+ },
+ {
+  "text": "bottom",
+  "startMs": 21280,
+  "endMs": 21480
+ },
+ {
+  "text": "where",
+  "startMs": 21480,
+  "endMs": 21640
+ },
+ {
+  "text": "the",
+  "startMs": 21640,
+  "endMs": 21820
+ },
+ {
+  "text": "push",
+  "startMs": 21820,
+  "endMs": 22020
+ },
+ {
+  "text": "is",
+  "startMs": 22020,
+  "endMs": 22500
+ },
+ {
+  "text": "strongest.",
+  "startMs": 22500,
+  "endMs": 23140
+ },
+ {
+  "text": "Now",
+  "startMs": 23380,
+  "endMs": 23580
+ },
+ {
+  "text": "it",
+  "startMs": 23580,
+  "endMs": 23820
+ },
+ {
+  "text": "stops",
+  "startMs": 23820,
+  "endMs": 24180
+ },
+ {
+  "text": "sliding.",
+  "startMs": 24180,
+  "endMs": 24560
+ },
+ {
+  "text": "But",
+  "startMs": 24720,
+  "endMs": 24920
+ },
+ {
+  "text": "when",
+  "startMs": 24920,
+  "endMs": 25280
+ },
+ {
+  "text": "spring",
+  "startMs": 25280,
+  "endMs": 25660
+ },
+ {
+  "text": "floods",
+  "startMs": 25660,
+  "endMs": 25960
+ },
+ {
+  "text": "hit,",
+  "startMs": 25960,
+  "endMs": 26040
+ },
+ {
+  "text": "the",
+  "startMs": 26380,
+  "endMs": 26620
+ },
+ {
+  "text": "water",
+  "startMs": 26620,
+  "endMs": 26980
+ },
+ {
+  "text": "spills",
+  "startMs": 26980,
+  "endMs": 27260
+ },
+ {
+  "text": "over",
+  "startMs": 27260,
+  "endMs": 27380
+ },
+ {
+  "text": "the",
+  "startMs": 27380,
+  "endMs": 27600
+ },
+ {
+  "text": "top",
+  "startMs": 27600,
+  "endMs": 27880
+ },
+ {
+  "text": "and",
+  "startMs": 27880,
+  "endMs": 28180
+ },
+ {
+  "text": "chews",
+  "startMs": 28180,
+  "endMs": 28480
+ },
+ {
+  "text": "away",
+  "startMs": 28480,
+  "endMs": 28640
+ },
+ {
+  "text": "the",
+  "startMs": 28640,
+  "endMs": 28880
+ },
+ {
+  "text": "base.",
+  "startMs": 28880,
+  "endMs": 29100
+ },
+ {
+  "text": "So",
+  "startMs": 29560,
+  "endMs": 29720
+ },
+ {
+  "text": "you",
+  "startMs": 29720,
+  "endMs": 30000
+ },
+ {
+  "text": "carve",
+  "startMs": 30000,
+  "endMs": 30180
+ },
+ {
+  "text": "a",
+  "startMs": 30180,
+  "endMs": 30600
+ },
+ {
+  "text": "curved",
+  "startMs": 30600,
+  "endMs": 30960
+ },
+ {
+  "text": "chute",
+  "startMs": 30960,
+  "endMs": 31260
+ },
+ {
+  "text": "along",
+  "startMs": 31260,
+  "endMs": 31460
+ },
+ {
+  "text": "the",
+  "startMs": 31460,
+  "endMs": 31800
+ },
+ {
+  "text": "side,",
+  "startMs": 31800,
+  "endMs": 31840
+ },
+ {
+  "text": "called",
+  "startMs": 32140,
+  "endMs": 32280
+ },
+ {
+  "text": "a",
+  "startMs": 32280,
+  "endMs": 32560
+ },
+ {
+  "text": "spillway,",
+  "startMs": 32560,
+  "endMs": 32940
+ },
+ {
+  "text": "to",
+  "startMs": 33240,
+  "endMs": 33440
+ },
+ {
+  "text": "dump",
+  "startMs": 33440,
+  "endMs": 33840
+ },
+ {
+  "text": "extra",
+  "startMs": 33840,
+  "endMs": 34140
+ },
+ {
+  "text": "water",
+  "startMs": 34140,
+  "endMs": 34660
+ },
+ {
+  "text": "safely",
+  "startMs": 34660,
+  "endMs": 35120
+ },
+ {
+  "text": "downstream.",
+  "startMs": 35120,
+  "endMs": 35440
+ },
+ {
+  "text": "Now",
+  "startMs": 36100,
+  "endMs": 36320
+ },
+ {
+  "text": "the",
+  "startMs": 36320,
+  "endMs": 36460
+ },
+ {
+  "text": "top",
+  "startMs": 36460,
+  "endMs": 36760
+ },
+ {
+  "text": "stays",
+  "startMs": 36760,
+  "endMs": 37080
+ },
+ {
+  "text": "dry.",
+  "startMs": 37080,
+  "endMs": 37240
+ },
+ {
+  "text": "But",
+  "startMs": 37760,
+  "endMs": 38120
+ },
+ {
+  "text": "water",
+  "startMs": 38120,
+  "endMs": 38460
+ },
+ {
+  "text": "still",
+  "startMs": 38460,
+  "endMs": 38860
+ },
+ {
+  "text": "creeps",
+  "startMs": 38860,
+  "endMs": 39420
+ },
+ {
+  "text": "underneath,",
+  "startMs": 39420,
+  "endMs": 39580
+ },
+ {
+  "text": "lifting",
+  "startMs": 40120,
+  "endMs": 40380
+ },
+ {
+  "text": "the",
+  "startMs": 40380,
+  "endMs": 40580
+ },
+ {
+  "text": "heavy",
+  "startMs": 40580,
+  "endMs": 40980
+ },
+ {
+  "text": "concrete",
+  "startMs": 40980,
+  "endMs": 41240
+ },
+ {
+  "text": "from",
+  "startMs": 41240,
+  "endMs": 41580
+ },
+ {
+  "text": "below.",
+  "startMs": 41580,
+  "endMs": 41780
+ },
+ {
+  "text": "So",
+  "startMs": 42220,
+  "endMs": 42380
+ },
+ {
+  "text": "you",
+  "startMs": 42380,
+  "endMs": 42600
+ },
+ {
+  "text": "drill",
+  "startMs": 42600,
+  "endMs": 42980
+ },
+ {
+  "text": "drain",
+  "startMs": 42980,
+  "endMs": 43340
+ },
+ {
+  "text": "pipes",
+  "startMs": 43340,
+  "endMs": 43660
+ },
+ {
+  "text": "deep",
+  "startMs": 43660,
+  "endMs": 43940
+ },
+ {
+  "text": "under",
+  "startMs": 43940,
+  "endMs": 44100
+ },
+ {
+  "text": "the",
+  "startMs": 44100,
+  "endMs": 44540
+ },
+ {
+  "text": "foundation",
+  "startMs": 44540,
+  "endMs": 44680
+ },
+ {
+  "text": "to",
+  "startMs": 45080,
+  "endMs": 45340
+ },
+ {
+  "text": "bleed",
+  "startMs": 45340,
+  "endMs": 45620
+ },
+ {
+  "text": "that",
+  "startMs": 45620,
+  "endMs": 45940
+ },
+ {
+  "text": "hidden",
+  "startMs": 45940,
+  "endMs": 46260
+ },
+ {
+  "text": "pressure",
+  "startMs": 46260,
+  "endMs": 46680
+ },
+ {
+  "text": "away.",
+  "startMs": 46680,
+  "endMs": 47340
+ },
+ {
+  "text": "Curve",
+  "startMs": 47460,
+  "endMs": 47680
+ },
+ {
+  "text": "that",
+  "startMs": 47680,
+  "endMs": 48000
+ },
+ {
+  "text": "whole",
+  "startMs": 48000,
+  "endMs": 48300
+ },
+ {
+  "text": "wall",
+  "startMs": 48300,
+  "endMs": 48580
+ },
+ {
+  "text": "into",
+  "startMs": 48580,
+  "endMs": 48760
+ },
+ {
+  "text": "the",
+  "startMs": 48760,
+  "endMs": 49040
+ },
+ {
+  "text": "canyon",
+  "startMs": 49040,
+  "endMs": 49460
+ },
+ {
+  "text": "walls",
+  "startMs": 49460,
+  "endMs": 49560
+ },
+ {
+  "text": "so",
+  "startMs": 49760,
+  "endMs": 49900
+ },
+ {
+  "text": "the",
+  "startMs": 49900,
+  "endMs": 49980
+ },
+ {
+  "text": "right",
+  "startMs": 49980,
+  "endMs": 50020
+ },
+ {
+  "text": "to",
+  "startMs": 50020,
+  "endMs": 50060
+ },
+ {
+  "text": "bleed",
+  "startMs": 50060,
+  "endMs": 50100
+ },
+ {
+  "text": "that",
+  "startMs": 50100,
+  "endMs": 50140
+ },
+ {
+  "text": "hidden",
+  "startMs": 50140,
+  "endMs": 50180
+ },
+ {
+  "text": "pressure",
+  "startMs": 50180,
+  "endMs": 50220
+ },
+ {
+  "text": "away.",
+  "startMs": 50220,
+  "endMs": 50260
+ },
+ {
+  "text": "Curve",
+  "startMs": 50260,
+  "endMs": 50300
+ },
+ {
+  "text": "that",
+  "startMs": 50300,
+  "endMs": 50340
+ },
+ {
+  "text": "whole",
+  "startMs": 50340,
+  "endMs": 50380
+ },
+ {
+  "text": "wall",
+  "startMs": 50380,
+  "endMs": 50420
+ },
+ {
+  "text": "into",
+  "startMs": 50420,
+  "endMs": 50460
+ },
+ {
+  "text": "the",
+  "startMs": 50460,
+  "endMs": 50500
+ },
+ {
+  "text": "canyon",
+  "startMs": 50500,
+  "endMs": 50540
+ },
+ {
+  "text": "walls",
+  "startMs": 50540,
+  "endMs": 50580
+ },
+ {
+  "text": "so",
+  "startMs": 50580,
+  "endMs": 50620
+ },
+ {
+  "text": "the",
+  "startMs": 50620,
+  "endMs": 50660
+ },
+ {
+  "text": "rock",
+  "startMs": 50660,
+  "endMs": 50700
+ },
+ {
+  "text": "shares",
+  "startMs": 50700,
+  "endMs": 50740
+ },
+ {
+  "text": "the",
+  "startMs": 50740,
+  "endMs": 50960
+ },
+ {
+  "text": "load.",
+  "startMs": 50960,
+  "endMs": 51360
+ },
+ {
+  "text": "Now,",
+  "startMs": 51800,
+  "endMs": 52120
+ },
+ {
+  "text": "thousands",
+  "startMs": 52340,
+  "endMs": 52640
+ },
+ {
+  "text": "of",
+  "startMs": 52640,
+  "endMs": 52780
+ },
+ {
+  "text": "tons",
+  "startMs": 52780,
+  "endMs": 52980
+ },
+ {
+  "text": "of",
+  "startMs": 52980,
+  "endMs": 53240
+ },
+ {
+  "text": "water",
+  "startMs": 53240,
+  "endMs": 53500
+ },
+ {
+  "text": "push",
+  "startMs": 53580,
+  "endMs": 53620
+ },
+ {
+  "text": "and",
+  "startMs": 54020,
+  "endMs": 54160
+ },
+ {
+  "text": "the",
+  "startMs": 54160,
+  "endMs": 54460
+ },
+ {
+  "text": "mountain",
+  "startMs": 54460,
+  "endMs": 54940
+ },
+ {
+  "text": "pushes",
+  "startMs": 54940,
+  "endMs": 55360
+ },
+ {
+  "text": "back.",
+  "startMs": 55360,
+  "endMs": 55500
+ },
+ {
+  "text": "You",
+  "startMs": 55940,
+  "endMs": 56140
+ },
+ {
+  "text": "just",
+  "startMs": 56140,
+  "endMs": 56360
+ },
+ {
+  "text": "built",
+  "startMs": 56360,
+  "endMs": 56600
+ },
+ {
+  "text": "a",
+  "startMs": 56600,
+  "endMs": 57100
+ },
+ {
+  "text": "concrete",
+  "startMs": 57100,
+  "endMs": 57400
+ },
+ {
+  "text": "arch",
+  "startMs": 57400,
+  "endMs": 57760
+ },
+ {
+  "text": "dam",
+  "startMs": 57760,
+  "endMs": 57920
+ },
+ {
+  "text": "that",
+  "startMs": 58260,
+  "endMs": 58560
+ },
+ {
+  "text": "holds",
+  "startMs": 58560,
+  "endMs": 58860
+ },
+ {
+  "text": "back",
+  "startMs": 58860,
+  "endMs": 59160
+ },
+ {
+  "text": "a",
+  "startMs": 59160,
+  "endMs": 59460
+ },
+ {
+  "text": "whole",
+  "startMs": 59460,
+  "endMs": 59840
+ },
+ {
+  "text": "lake.",
+  "startMs": 59840,
+  "endMs": 60000
+ }
+]
