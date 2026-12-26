@@ -195,17 +195,15 @@ const CabinWindow: React.FC<{ opacity: number }> = ({ opacity }) => {
 };
 
 // Animated aerodynamic streamlines flowing around the wing
+// Animated aerodynamic streamlines flowing around the wing
 const AirflowLines: React.FC<{
   active: number; // 0 to 1
   tiltAngle: number;
   fastSpeed: boolean;
 }> = ({ active, tiltAngle, fastSpeed }) => {
   const f = useCurrentFrame();
-  if (active <= 0.01) return null;
 
   const count = 16;
-  const speedMult = fastSpeed ? 1.9 : 1.0;
-
   // Streamline paths over top and underneath
   const lines = useMemo(() => {
     const list: { isTop: boolean; xOff: number; yBase: number; phase: number }[] = [];
@@ -217,6 +215,10 @@ const AirflowLines: React.FC<{
     }
     return list;
   }, []);
+
+  if (active <= 0.01) return null;
+
+  const speedMult = fastSpeed ? 1.9 : 1.0;
 
   return (
     <group>
