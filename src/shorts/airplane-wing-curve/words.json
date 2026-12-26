@@ -1,0 +1,617 @@
+[
+ {
+  "text": "An",
+  "startMs": 440,
+  "endMs": 860
+ },
+ {
+  "text": "airplane",
+  "startMs": 860,
+  "endMs": 1120
+ },
+ {
+  "text": "wing",
+  "startMs": 1120,
+  "endMs": 1400
+ },
+ {
+  "text": "looks",
+  "startMs": 1400,
+  "endMs": 1740
+ },
+ {
+  "text": "flat",
+  "startMs": 1740,
+  "endMs": 1960
+ },
+ {
+  "text": "from",
+  "startMs": 1960,
+  "endMs": 2160
+ },
+ {
+  "text": "your",
+  "startMs": 2160,
+  "endMs": 2420
+ },
+ {
+  "text": "seat,",
+  "startMs": 2420,
+  "endMs": 2620
+ },
+ {
+  "text": "but",
+  "startMs": 2740,
+  "endMs": 3120
+ },
+ {
+  "text": "slice",
+  "startMs": 3120,
+  "endMs": 3300
+ },
+ {
+  "text": "it",
+  "startMs": 3300,
+  "endMs": 3480
+ },
+ {
+  "text": "open",
+  "startMs": 3480,
+  "endMs": 3760
+ },
+ {
+  "text": "and",
+  "startMs": 3760,
+  "endMs": 3900
+ },
+ {
+  "text": "the",
+  "startMs": 3900,
+  "endMs": 4100
+ },
+ {
+  "text": "top",
+  "startMs": 4100,
+  "endMs": 4320
+ },
+ {
+  "text": "is",
+  "startMs": 4320,
+  "endMs": 4680
+ },
+ {
+  "text": "curved,",
+  "startMs": 4680,
+  "endMs": 4900
+ },
+ {
+  "text": "while",
+  "startMs": 4960,
+  "endMs": 5000
+ },
+ {
+  "text": "the",
+  "startMs": 5140,
+  "endMs": 5360
+ },
+ {
+  "text": "bottom",
+  "startMs": 5360,
+  "endMs": 5560
+ },
+ {
+  "text": "is",
+  "startMs": 5560,
+  "endMs": 5920
+ },
+ {
+  "text": "almost",
+  "startMs": 5920,
+  "endMs": 6280
+ },
+ {
+  "text": "flat.",
+  "startMs": 6280,
+  "endMs": 6680
+ },
+ {
+  "text": "That",
+  "startMs": 6940,
+  "endMs": 7300
+ },
+ {
+  "text": "curve",
+  "startMs": 7300,
+  "endMs": 7520
+ },
+ {
+  "text": "is",
+  "startMs": 7520,
+  "endMs": 7660
+ },
+ {
+  "text": "the",
+  "startMs": 7660,
+  "endMs": 7940
+ },
+ {
+  "text": "whole",
+  "startMs": 7940,
+  "endMs": 8300
+ },
+ {
+  "text": "trick.",
+  "startMs": 8300,
+  "endMs": 8600
+ },
+ {
+  "text": "As",
+  "startMs": 8780,
+  "endMs": 8940
+ },
+ {
+  "text": "the",
+  "startMs": 8940,
+  "endMs": 9220
+ },
+ {
+  "text": "plane",
+  "startMs": 9220,
+  "endMs": 9560
+ },
+ {
+  "text": "speeds",
+  "startMs": 9560,
+  "endMs": 9980
+ },
+ {
+  "text": "forward,",
+  "startMs": 9980,
+  "endMs": 10260
+ },
+ {
+  "text": "air",
+  "startMs": 10420,
+  "endMs": 10840
+ },
+ {
+  "text": "rushes",
+  "startMs": 10840,
+  "endMs": 11080
+ },
+ {
+  "text": "over",
+  "startMs": 11080,
+  "endMs": 11240
+ },
+ {
+  "text": "the",
+  "startMs": 11240,
+  "endMs": 11440
+ },
+ {
+  "text": "curved",
+  "startMs": 11440,
+  "endMs": 11740
+ },
+ {
+  "text": "top",
+  "startMs": 11740,
+  "endMs": 12040
+ },
+ {
+  "text": "and",
+  "startMs": 12040,
+  "endMs": 12440
+ },
+ {
+  "text": "speeds",
+  "startMs": 12440,
+  "endMs": 12720
+ },
+ {
+  "text": "up.",
+  "startMs": 12720,
+  "endMs": 13180
+ },
+ {
+  "text": "Faster",
+  "startMs": 13380,
+  "endMs": 13660
+ },
+ {
+  "text": "air",
+  "startMs": 13660,
+  "endMs": 13880
+ },
+ {
+  "text": "means",
+  "startMs": 13880,
+  "endMs": 14200
+ },
+ {
+  "text": "lower",
+  "startMs": 14200,
+  "endMs": 14600
+ },
+ {
+  "text": "pressure",
+  "startMs": 14600,
+  "endMs": 14960
+ },
+ {
+  "text": "above",
+  "startMs": 14960,
+  "endMs": 15120
+ },
+ {
+  "text": "the",
+  "startMs": 15120,
+  "endMs": 15320
+ },
+ {
+  "text": "wing.",
+  "startMs": 15320,
+  "endMs": 15680
+ },
+ {
+  "text": "Underneath,",
+  "startMs": 15920,
+  "endMs": 16380
+ },
+ {
+  "text": "the",
+  "startMs": 16440,
+  "endMs": 16640
+ },
+ {
+  "text": "air",
+  "startMs": 16640,
+  "endMs": 16860
+ },
+ {
+  "text": "stays",
+  "startMs": 16860,
+  "endMs": 17320
+ },
+ {
+  "text": "slower,",
+  "startMs": 17320,
+  "endMs": 17520
+ },
+ {
+  "text": "so",
+  "startMs": 17600,
+  "endMs": 17800
+ },
+ {
+  "text": "its",
+  "startMs": 17800,
+  "endMs": 18100
+ },
+ {
+  "text": "pressure",
+  "startMs": 18100,
+  "endMs": 18380
+ },
+ {
+  "text": "stays",
+  "startMs": 18380,
+  "endMs": 18800
+ },
+ {
+  "text": "higher,",
+  "startMs": 18800,
+  "endMs": 19040
+ },
+ {
+  "text": "pushing",
+  "startMs": 19260,
+  "endMs": 19440
+ },
+ {
+  "text": "the",
+  "startMs": 19440,
+  "endMs": 19600
+ },
+ {
+  "text": "wing",
+  "startMs": 19600,
+  "endMs": 19900
+ },
+ {
+  "text": "up.",
+  "startMs": 19900,
+  "endMs": 20180
+ },
+ {
+  "text": "The",
+  "startMs": 20340,
+  "endMs": 20500
+ },
+ {
+  "text": "wing",
+  "startMs": 20500,
+  "endMs": 20860
+ },
+ {
+  "text": "also",
+  "startMs": 20860,
+  "endMs": 21140
+ },
+ {
+  "text": "tilts",
+  "startMs": 21140,
+  "endMs": 21660
+ },
+ {
+  "text": "slightly,",
+  "startMs": 21660,
+  "endMs": 21820
+ },
+ {
+  "text": "shoving",
+  "startMs": 21980,
+  "endMs": 22300
+ },
+ {
+  "text": "air",
+  "startMs": 22300,
+  "endMs": 22780
+ },
+ {
+  "text": "downward,",
+  "startMs": 22780,
+  "endMs": 23000
+ },
+ {
+  "text": "and",
+  "startMs": 23120,
+  "endMs": 23240
+ },
+ {
+  "text": "when",
+  "startMs": 23240,
+  "endMs": 23460
+ },
+ {
+  "text": "you",
+  "startMs": 23460,
+  "endMs": 23660
+ },
+ {
+  "text": "push",
+  "startMs": 23660,
+  "endMs": 23900
+ },
+ {
+  "text": "air",
+  "startMs": 23900,
+  "endMs": 24180
+ },
+ {
+  "text": "down,",
+  "startMs": 24180,
+  "endMs": 24360
+ },
+ {
+  "text": "the",
+  "startMs": 24440,
+  "endMs": 24480
+ },
+ {
+  "text": "air",
+  "startMs": 24700,
+  "endMs": 25060
+ },
+ {
+  "text": "pushes",
+  "startMs": 25060,
+  "endMs": 25320
+ },
+ {
+  "text": "back",
+  "startMs": 25320,
+  "endMs": 25540
+ },
+ {
+  "text": "up.",
+  "startMs": 25540,
+  "endMs": 25640
+ },
+ {
+  "text": "Two",
+  "startMs": 26060,
+  "endMs": 26360
+ },
+ {
+  "text": "pushes,",
+  "startMs": 26360,
+  "endMs": 26560
+ },
+ {
+  "text": "one",
+  "startMs": 26860,
+  "endMs": 27120
+ },
+ {
+  "text": "wing.",
+  "startMs": 27120,
+  "endMs": 27280
+ },
+ {
+  "text": "Speed",
+  "startMs": 27760,
+  "endMs": 27920
+ },
+ {
+  "text": "up",
+  "startMs": 27920,
+  "endMs": 28120
+ },
+ {
+  "text": "enough",
+  "startMs": 28120,
+  "endMs": 28360
+ },
+ {
+  "text": "and",
+  "startMs": 28360,
+  "endMs": 28580
+ },
+ {
+  "text": "that",
+  "startMs": 28580,
+  "endMs": 28860
+ },
+ {
+  "text": "lift",
+  "startMs": 28860,
+  "endMs": 29100
+ },
+ {
+  "text": "beats",
+  "startMs": 29100,
+  "endMs": 29320
+ },
+ {
+  "text": "the",
+  "startMs": 29320,
+  "endMs": 29460
+ },
+ {
+  "text": "weight",
+  "startMs": 29460,
+  "endMs": 29620
+ },
+ {
+  "text": "of",
+  "startMs": 29620,
+  "endMs": 29720
+ },
+ {
+  "text": "the",
+  "startMs": 29720,
+  "endMs": 30000
+ },
+ {
+  "text": "whole",
+  "startMs": 30000,
+  "endMs": 30400
+ },
+ {
+  "text": "plane.",
+  "startMs": 30400,
+  "endMs": 30560
+ },
+ {
+  "text": "That",
+  "startMs": 31020,
+  "endMs": 31200
+ },
+ {
+  "text": "is",
+  "startMs": 31200,
+  "endMs": 31380
+ },
+ {
+  "text": "why",
+  "startMs": 31380,
+  "endMs": 31520
+ },
+ {
+  "text": "the",
+  "startMs": 31520,
+  "endMs": 31700
+ },
+ {
+  "text": "wing",
+  "startMs": 31700,
+  "endMs": 31940
+ },
+ {
+  "text": "is",
+  "startMs": 31940,
+  "endMs": 32300
+ },
+ {
+  "text": "curved.",
+  "startMs": 32300,
+  "endMs": 32460
+ },
+ {
+  "text": "It",
+  "startMs": 32700,
+  "endMs": 32940
+ },
+ {
+  "text": "turns",
+  "startMs": 32940,
+  "endMs": 33320
+ },
+ {
+  "text": "rushing",
+  "startMs": 33320,
+  "endMs": 33580
+ },
+ {
+  "text": "air",
+  "startMs": 33580,
+  "endMs": 33780
+ },
+ {
+  "text": "into",
+  "startMs": 33780,
+  "endMs": 34040
+ },
+ {
+  "text": "a",
+  "startMs": 34040,
+  "endMs": 34240
+ },
+ {
+  "text": "giant",
+  "startMs": 34240,
+  "endMs": 34760
+ },
+ {
+  "text": "invisible",
+  "startMs": 34760,
+  "endMs": 35220
+ },
+ {
+  "text": "hand,",
+  "startMs": 35220,
+  "endMs": 35440
+ },
+ {
+  "text": "holding",
+  "startMs": 35660,
+  "endMs": 35840
+ },
+ {
+  "text": "the",
+  "startMs": 35840,
+  "endMs": 36060
+ },
+ {
+  "text": "plane",
+  "startMs": 36060,
+  "endMs": 36240
+ },
+ {
+  "text": "in",
+  "startMs": 36240,
+  "endMs": 36360
+ },
+ {
+  "text": "the",
+  "startMs": 36360,
+  "endMs": 36660
+ },
+ {
+  "text": "sky.",
+  "startMs": 36660,
+  "endMs": 36840
+ }
+]

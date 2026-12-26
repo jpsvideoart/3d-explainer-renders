@@ -1,7 +1,11 @@
 import { Composition } from "remotion";
 import { FPS, HEIGHT, WIDTH } from "./kit/theme";
-import { END, Short } from "./shorts/arch-dam-lake/Short";
+import { END as END_adl, Short as Short_adl } from "./shorts/arch-dam-lake/Short";
+import { END as END_awc, Short as Short_awc } from "./shorts/airplane-wing-curve/Short";
 
 export const Root: React.FC = () => (
-  <Composition id="Short-arch-dam-lake" component={Short} durationInFrames={END} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <>
+    <Composition id="Short-arch-dam-lake" component={Short_adl} durationInFrames={END_adl} fps={FPS} width={WIDTH} height={HEIGHT} />
+    <Composition id="Short-airplane-wing-curve" component={Short_awc} durationInFrames={END_awc} fps={FPS} width={WIDTH} height={HEIGHT} />
+  </>
 );
