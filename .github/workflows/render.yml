@@ -71,18 +71,18 @@ jobs:
             -map "[v]" -map "[a]" -shortest \
             -c:v libx264 -crf 19 -preset medium -pix_fmt yuv420p \
             -c:a aac -b:a 192k -movflags +faststart \
-            airplane-wing-curve-v3-github.mp4
+            airplane-wing-curve-v4-github.mp4
           # Light upload version
-          ffmpeg -y -i airplane-wing-curve-v3-github.mp4 \
+          ffmpeg -y -i airplane-wing-curve-v4-github.mp4 \
             -c:v libx264 -crf 25 -preset medium -pix_fmt yuv420p \
             -c:a copy -movflags +faststart \
-            airplane-wing-curve-v3-github-light.mp4
-          ls -lh airplane-wing-curve-v3-github*.mp4
-          ffprobe -v error -show_entries stream=width,height,r_frame_rate -show_entries format=duration,size -of default=noprint_wrappers=1 airplane-wing-curve-v3-github.mp4
+            airplane-wing-curve-v4-github-light.mp4
+          ls -lh airplane-wing-curve-v4-github*.mp4
+          ffprobe -v error -show_entries stream=width,height,r_frame_rate -show_entries format=duration,size -of default=noprint_wrappers=1 airplane-wing-curve-v4-github.mp4
       - uses: actions/upload-artifact@v4
         with:
-          name: airplane-wing-curve-v3-final
+          name: airplane-wing-curve-v4-final
           path: |
-            airplane-wing-curve-v3-github.mp4
-            airplane-wing-curve-v3-github-light.mp4
+            airplane-wing-curve-v4-github.mp4
+            airplane-wing-curve-v4-github-light.mp4
           retention-days: 7

@@ -171,13 +171,13 @@ const CloudLayer: React.FC<{ speed?: number }> = ({ speed = 1 }) => {
   const f = useCurrentFrame();
   const clouds = useMemo(() => {
     const list: CloudCluster[] = [];
-    const seeds = [3, 11, 17, 23, 31, 41, 53, 61, 71, 83];
+    const seeds = [3, 11, 17, 23, 31, 41, 53, 61, 71, 83, 97, 107, 113, 127, 137, 149];
     for (let i = 0; i < seeds.length; i++) {
       const s = seeds[i];
-      const x = ((s * 41) % 100) - 50;
-      const z = ((s * 67) % 110) - 55;
-      const y = -22 - ((s * 7) % 5);
-      const scale = 3.6 + (s % 4) * 0.8;
+      const x = ((s * 41) % 240) - 120;
+      const z = ((s * 67) % 260) - 130;
+      const y = -30 - ((s * 7) % 6);
+      const scale = (3.6 + (s % 4) * 0.8) * 0.65;
 
       const puffs: PuffDef[] = [];
       const numPuffs = 6 + (s % 3); // 6 to 8 overlapping spheres
@@ -194,12 +194,12 @@ const CloudLayer: React.FC<{ speed?: number }> = ({ speed = 1 }) => {
     return list;
   }, []);
 
-  const drift = (f * 0.035 * speed) % 110;
+  const drift = (f * 0.035 * speed) % 260;
 
   return (
     <group>
       {clouds.map((c, i) => {
-        const z = ((c.pos[2] + drift + 55) % 110) - 55;
+        const z = ((c.pos[2] + drift + 130) % 260) - 130;
         return (
           <group key={i} position={[c.pos[0], c.pos[1], z]} scale={c.scale}>
             {c.puffs.map((p, pk) => (
@@ -210,7 +210,7 @@ const CloudLayer: React.FC<{ speed?: number }> = ({ speed = 1 }) => {
                   roughness={1.0}
                   metalness={0.0}
                   transparent
-                  opacity={0.92}
+                  opacity={0.85}
                 />
               </mesh>
             ))}
@@ -443,9 +443,9 @@ export const World: React.FC = () => {
         <group>
           <mesh geometry={rightWingGeom}>
             <meshStandardMaterial
-              color="#f97316"
+              color="#fb7c1e"
               emissive="#7c2d12"
-              emissiveIntensity={0.25}
+              emissiveIntensity={0.18}
               roughness={0.32}
               metalness={0.1}
               side={THREE.DoubleSide}
