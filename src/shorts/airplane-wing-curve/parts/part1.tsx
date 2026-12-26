@@ -4,11 +4,11 @@ import { S, move, sh, w } from "../common";
 
 export const part1: ShotDef[] = [
   // 1. "An airplane wing looks flat from your seat."
-  // Cabin window POV looking out across the right wing; pulled back to fit whole wing section in 9:16 vertical view.
+  // Whole-plane front-quarter view: angled to fit 24-unit span & fuselage in 9:16 frame cleanly.
   S(
     0,
     8,
-    move(sh([-22.0, 9.0, -36.0], [0.0, 0.5, 1.0], 44), sh([-19.0, 7.0, -32.0], [0.0, 0.5, 1.0], 44)),
+    move(sh([-14.2, 8.2, -46.5], [-1.5, 0.6, 0.5], 46), sh([-13.0, 7.2, -44.0], [-1.5, 0.6, 0.5], 48)),
     undefined,
     undefined,
     [3.5, 0, 0],
@@ -16,11 +16,11 @@ export const part1: ShotDef[] = [
   ),
 
   // 2. "But slice it open, and the top is curved"
-  // Laser cutaway slices across the wing chord, revealing the true teardrop airfoil shape.
+  // Cutaway with airplane context: fuselage and cabin windows framed in background behind wing chord.
   S(
     8,
     16,
-    move(sh([10.5, 9.0, 11.0], [3.8, 0.1, 0.0], 40), sh([9.5, 7.5, 9.8], [3.8, 0.1, 0.0], 38)),
+    move(sh([7.5, 6.5, 8.5], [2.2, 0.3, 0.0], 40), sh([6.8, 5.5, 7.5], [2.2, 0.3, 0.0], 38)),
     <Tag text="AIRFOIL" at={w(9)} until={w(16)} x={50} y={15} color="#38bdf8" />,
     undefined,
     [3.8, 0, 0],
@@ -28,11 +28,11 @@ export const part1: ShotDef[] = [
   ),
 
   // 3. "while the bottom is almost flat."
-  // Profile side view down the wing span highlighting the arched curved top vs flat bottom baseline.
+  // Profile view showing top curve vs flat bottom, pulled back to keep fuselage & wing root visible.
   S(
     16,
     23,
-    move(sh([17.5, 2.5, 0.0], [3.8, 0.1, 0.0], 36), sh([16.0, 2.0, 0.0], [3.8, 0.1, 0.0], 34)),
+    move(sh([12.5, 4.0, 7.5], [2.2, 0.2, 0.0], 36), sh([11.0, 3.2, 6.5], [2.2, 0.2, 0.0], 34)),
     <Tag text="CURVED TOP" at={w(16)} until={w(23)} x={50} y={15} color="#60a5fa" />,
     undefined,
     [3.8, 0, 0],
@@ -40,11 +40,11 @@ export const part1: ShotDef[] = [
   ),
 
   // 4. "That curve is the whole trick."
-  // Dynamic orbital pan around the cross-section airfoil profile aligning with aerodynamic flow axis.
+  // Camber view framed with engine nacelle & fuselage wall providing clear airplane scale.
   S(
     23,
     29,
-    move(sh([13.5, 5.0, -8.0], [3.8, 0.2, 0.1], 38), sh([12.2, 4.2, -7.2], [3.8, 0.2, 0.1], 38)),
+    move(sh([10.5, 5.5, -8.5], [2.4, 0.3, 0.0], 38), sh([9.2, 4.5, -7.5], [2.4, 0.3, 0.0], 38)),
     <Tag text="CAMBER" at={w(24)} until={w(29)} x={50} y={15} color="#a78bfa" />,
     undefined,
     [3.8, 0, 0],
@@ -52,11 +52,11 @@ export const part1: ShotDef[] = [
   ),
 
   // 5. "As the plane speeds forward, air rushes over the curved top and speeds up."
-  // Streamlines activate: air flowing over the curved crest squeezes and speeds up significantly.
+  // Airflow over upper curve, offset toward fuselage so windows and wing root structure read clearly.
   S(
     29,
     43,
-    move(sh([13.8, 6.5, -9.5], [3.6, 0.4, 0.4], 40), sh([11.8, 5.2, -8.0], [3.6, 0.4, 0.4], 38)),
+    move(sh([9.8, 6.0, -8.5], [2.2, 0.4, 0.2], 40), sh([8.5, 5.0, -7.2], [2.2, 0.4, 0.2], 38)),
     <Tag text="FASTER AIR" at={w(35)} until={w(43)} x={50} y={15} color="#00f2fe" />,
     undefined,
     [3.8, 0.2, 0],
@@ -64,11 +64,11 @@ export const part1: ShotDef[] = [
   ),
 
   // 6. "Faster air means lower pressure above the wing."
-  // Bernoulli low-pressure zone emerges as a glowing cyan suction cloud above the curve.
+  // Low pressure zone above orange wing, angled to reveal fuselage top & cabin window row.
   S(
     43,
     51,
-    move(sh([8.5, 11.5, 7.5], [3.8, 0.4, -0.1], 38), sh([7.5, 9.5, 6.2], [3.8, 0.4, -0.1], 36)),
+    move(sh([7.2, 9.5, 7.0], [2.0, 0.4, -0.1], 38), sh([6.2, 8.0, 5.8], [2.0, 0.4, -0.1], 36)),
     <Tag text="LOW PRESSURE" at={w(46)} until={w(51)} x={50} y={15} color="#00f2fe" />,
     undefined,
     [3.8, 0.3, 0],
@@ -76,11 +76,11 @@ export const part1: ShotDef[] = [
   ),
 
   // 7. "Underneath, the air stays slower, so its pressure stays higher, pushing the wing up."
-  // Low angle looking up at the flat wing underside: warm high pressure glow and upward push arrows.
+  // Underside angle showing high pressure, keeping engine nacelle, fuselage belly & window edge in frame.
   S(
     51,
     65,
-    move(sh([12.5, -8.5, 8.5], [3.8, -0.1, 0.0], 40), sh([10.5, -7.0, 7.0], [3.8, -0.1, 0.0], 38)),
+    move(sh([8.8, -7.0, 7.5], [1.8, -0.2, 0.0], 40), sh([7.5, -5.8, 6.2], [1.8, -0.2, 0.0], 38)),
     <Tag text="HIGH PRESSURE" at={w(58)} until={w(65)} x={50} y={15} color="#f59e0b" />,
     undefined,
     [3.8, -0.2, 0],
@@ -88,11 +88,11 @@ export const part1: ShotDef[] = [
   ),
 
   // 8. "The wing also tilts slightly, shoving air downward."
-  // Wing pitch tilts ~6 degrees; streamlines striking underside deflect sharply downward into downwash.
+  // Wing pitch tilt with downwash, framed to keep engine mount and fuselage side recognizable.
   S(
     65,
     73,
-    move(sh([16.5, 4.5, 5.5], [3.5, 0.2, 0.6], 42), sh([14.2, 3.5, 4.5], [3.5, 0.2, 0.6], 40)),
+    move(sh([10.5, 4.5, 6.5], [2.2, 0.2, 0.4], 40), sh([9.0, 3.6, 5.2], [2.2, 0.2, 0.4], 38)),
     <Tag text="AIR PUSHED DOWN" at={w(68)} until={w(73)} x={50} y={15} color="#fb923c" />,
     undefined,
     [3.6, 0.1, 0.5],
@@ -100,11 +100,11 @@ export const part1: ShotDef[] = [
   ),
 
   // 9. "And when you push air down, the air pushes back up."
-  // Newton's 3rd law: powerful upward green reaction lift force pushes back on the wing.
+  // Newton 3rd law reaction force vector with clear airplane body context behind wing root.
   S(
     73,
     84,
-    move(sh([14.5, 3.5, 10.5], [3.2, 0.6, 0.0], 40), sh([12.5, 2.8, 8.8], [3.2, 0.6, 0.0], 38)),
+    move(sh([10.0, 4.2, 8.5], [2.0, 0.5, 0.0], 40), sh([8.5, 3.4, 7.0], [2.0, 0.5, 0.0], 38)),
     <Tag text="LIFT" at={w(79)} until={w(84)} x={50} y={15} color="#22c55e" />,
     undefined,
     [3.5, 0.4, 0],
@@ -112,11 +112,11 @@ export const part1: ShotDef[] = [
   ),
 
   // 10. "Two pushes, one wing."
-  // Pulling back to 3/4 view: Bernoulli pressure difference + Newtonian downwash reaction visible together.
+  // Medium wide shot showing both push mechanisms while anchoring wing to white fuselage.
   S(
     84,
     88,
-    move(sh([16.5, 10.5, 13.5], [1.8, 0.4, 0.0], 44), sh([14.2, 8.8, 11.2], [1.8, 0.4, 0.0], 42)),
+    move(sh([11.5, 8.5, 11.0], [1.2, 0.4, 0.0], 42), sh([9.8, 7.0, 9.2], [1.2, 0.4, 0.0], 40)),
     <Tag text="TWO PUSHES" at={w(84)} until={w(88)} x={50} y={15} color="#38bdf8" />,
     undefined,
     [2.0, 0.3, 0],
@@ -124,11 +124,11 @@ export const part1: ShotDef[] = [
   ),
 
   // 11. "Speed up enough, and that lift beats the weight of the whole plane."
-  // Full aircraft view: green LIFT vector overtakes red WEIGHT vector; airliner rises gracefully into the clouds.
+  // Full aircraft hero shot: front-quarter angle fitting full wingspan into vertical 9:16 frame.
   S(
     88,
     101,
-    move(sh([-22.0, 8.0, -32.0], [0.0, 0.6, 0.0], 44), sh([-19.0, 6.5, -29.0], [0.0, 0.8, 0.5], 42)),
+    move(sh([-14.5, 8.5, -47.0], [-1.5, 0.6, 0.5], 46), sh([-13.2, 7.4, -44.2], [-1.4, 0.7, 0.5], 48)),
     <Tag text="LIFT > WEIGHT" at={w(93)} until={w(101)} x={50} y={15} color="#22c55e" />,
     undefined,
     [0, 0.5, 0],
@@ -136,11 +136,11 @@ export const part1: ShotDef[] = [
   ),
 
   // 12. "That is why the wing is curved:"
-  // Cinematic arc panning along the gleaming curved leading edge cutting cleanly through the sky.
+  // Dynamic arc along leading edge showing curve transitioning into airplane fuselage.
   S(
     101,
     108,
-    move(sh([11.5, 5.5, -13.5], [2.2, 0.1, -0.8], 40), sh([9.8, 4.6, -12.0], [2.2, 0.1, -0.8], 38)),
+    move(sh([8.5, 4.8, -10.5], [1.5, 0.2, -0.5], 38), sh([7.2, 4.0, -9.0], [1.5, 0.2, -0.5], 36)),
     <Tag text="AERODYNAMIC CURVE" at={w(104)} until={w(108)} x={50} y={15} color="#60a5fa" />,
     undefined,
     [2.5, 0, -1],
@@ -148,11 +148,11 @@ export const part1: ShotDef[] = [
   ),
 
   // 13. "It turns rushing air into a giant invisible hand, holding the plane in the sky."
-  // Hero finale: glowing aerodynamic lift cradle ("giant invisible hand") holds the airliner in flight.
+  // Hero finale: complete airliner cleanly framed within 9:16 vertical view supported by lift.
   S(
     108,
     null,
-    move(sh([-21.0, 9.0, -37.0], [0.0, 0.6, 1.0], 46), sh([-17.5, 7.0, -32.5], [0.0, 0.6, 1.0], 44)),
+    move(sh([-14.0, 8.0, -46.0], [-1.5, 0.6, 0.5], 46), sh([-12.8, 7.0, -43.8], [-1.5, 0.6, 0.5], 48)),
     <Tag text="THE CURVE = LIFT" at={w(114)} until={1140} x={50} y={15} color="#38bdf8" />,
     undefined,
     [0, 0.5, 0],

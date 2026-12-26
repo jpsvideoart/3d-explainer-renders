@@ -163,21 +163,33 @@ const Arrow3D: React.FC<{
   );
 };
 
-// Procedural clouds positioned far below the aircraft
+// Procedural multi-sphere puffy clouds positioned far below the aircraft
+type PuffDef = { offset: V3; radius: number };
+type CloudCluster = { pos: V3; scale: number; puffs: PuffDef[] };
+
 const CloudLayer: React.FC<{ speed?: number }> = ({ speed = 1 }) => {
   const f = useCurrentFrame();
   const clouds = useMemo(() => {
-    const list: { pos: V3; scale: V3 }[] = [];
+    const list: CloudCluster[] = [];
     const seeds = [3, 11, 17, 23, 31, 41, 53, 61, 71, 83];
     for (let i = 0; i < seeds.length; i++) {
       const s = seeds[i];
       const x = ((s * 41) % 100) - 50;
       const z = ((s * 67) % 110) - 55;
-      const y = -18 - ((s * 7) % 4);
-      const sx = 9 + (s % 7);
-      const sy = 1.6 + (s % 3) * 0.4;
-      const sz = 7 + (s % 6);
-      list.push({ pos: [x, y, z], scale: [sx, sy, sz] });
+      const y = -22 - ((s * 7) % 5);
+      const scale = 3.6 + (s % 4) * 0.8;
+
+      const puffs: PuffDef[] = [];
+      const numPuffs = 6 + (s % 3); // 6 to 8 overlapping spheres
+      for (let k = 0; k < numPuffs; k++) {
+        const ps = s * 13 + k * 17;
+        const px = (((ps * 19) % 30) - 15) * 0.18;
+        const py = (((ps * 23) % 18) * 0.08) - 0.15;
+        const pz = (((ps * 29) % 24) - 12) * 0.15;
+        const pr = 1.15 + ((ps * 31) % 15) * 0.09;
+        puffs.push({ offset: [px, py, pz], radius: pr });
+      }
+      list.push({ pos: [x, y, z], scale, puffs });
     }
     return list;
   }, []);
@@ -189,16 +201,20 @@ const CloudLayer: React.FC<{ speed?: number }> = ({ speed = 1 }) => {
       {clouds.map((c, i) => {
         const z = ((c.pos[2] + drift + 55) % 110) - 55;
         return (
-          <mesh key={i} position={[c.pos[0], c.pos[1], z]} scale={c.scale}>
-            <sphereGeometry args={[1, 16, 12]} />
-            <meshStandardMaterial
-              color="#94a3b8"
-              roughness={0.9}
-              metalness={0.0}
-              transparent
-              opacity={0.45}
-            />
-          </mesh>
+          <group key={i} position={[c.pos[0], c.pos[1], z]} scale={c.scale}>
+            {c.puffs.map((p, pk) => (
+              <mesh key={pk} position={p.offset}>
+                <sphereGeometry args={[p.radius, 14, 10]} />
+                <meshStandardMaterial
+                  color="#eef4fb"
+                  roughness={1.0}
+                  metalness={0.0}
+                  transparent
+                  opacity={0.92}
+                />
+              </mesh>
+            ))}
+          </group>
         );
       })}
     </group>
@@ -367,10 +383,16 @@ export const World: React.FC = () => {
 
       {/* FULL AIRPLANE MODEL */}
       <group rotation={[-wingTilt, 0, 0]}>
-        {/* Fuselage via LatheGeometry (rotated so nose points to -Z) */}
+        {/* Fuselage via LatheGeometry (semi-realistic clearcoated physical material) */}
         <mesh rotation={[Math.PI / 2, 0, 0]}>
           <latheGeometry args={[fuselagePoints, 36]} />
-          <meshStandardMaterial color="#f8fafc" roughness={0.3} metalness={0.12} />
+          <meshPhysicalMaterial
+            color="#f8fafc"
+            roughness={0.28}
+            metalness={0.05}
+            clearcoat={0.3}
+            clearcoatRoughness={0.2}
+          />
         </mesh>
 
         {/* Cockpit Windshield Wraparound Band */}
@@ -390,11 +412,11 @@ export const World: React.FC = () => {
           <React.Fragment key={idx}>
             <mesh position={[1.35, 0.38, zPos]}>
               <boxGeometry args={[0.06, 0.22, 0.16]} />
-              <meshStandardMaterial color="#0f172a" roughness={0.1} metalness={0.8} />
+              <meshStandardMaterial color="#0f172a" roughness={0.1} metalness={0.9} />
             </mesh>
             <mesh position={[-1.35, 0.38, zPos]}>
               <boxGeometry args={[0.06, 0.22, 0.16]} />
-              <meshStandardMaterial color="#0f172a" roughness={0.1} metalness={0.8} />
+              <meshStandardMaterial color="#0f172a" roughness={0.1} metalness={0.9} />
             </mesh>
           </React.Fragment>
         ))}
@@ -417,11 +439,13 @@ export const World: React.FC = () => {
           <meshStandardMaterial color="#cbd5e1" roughness={0.3} metalness={0.15} />
         </mesh>
 
-        {/* RIGHT WING (Vivid Orange Subject Wing) */}
+        {/* RIGHT WING (Vivid Orange Subject Wing with soft underside self-emissive so it never goes black) */}
         <group>
           <mesh geometry={rightWingGeom}>
             <meshStandardMaterial
               color="#f97316"
+              emissive="#7c2d12"
+              emissiveIntensity={0.25}
               roughness={0.32}
               metalness={0.1}
               side={THREE.DoubleSide}
@@ -456,7 +480,7 @@ export const World: React.FC = () => {
           <group key={idx} position={[xPos, -0.95, -0.1]}>
             <mesh rotation={[Math.PI / 2, 0, 0]}>
               <cylinderGeometry args={[0.66, 0.6, 2.8, 32]} />
-              <meshStandardMaterial color="#cbd5e1" roughness={0.25} metalness={0.35} />
+              <meshStandardMaterial color="#cbd5e1" roughness={0.2} metalness={0.6} />
             </mesh>
             <mesh position={[0, 0, -1.39]}>
               <circleGeometry args={[0.62, 32]} />
@@ -468,7 +492,7 @@ export const World: React.FC = () => {
             </mesh>
             <mesh position={[0, 0.58, 0.2]}>
               <boxGeometry args={[0.16, 0.68, 1.6]} />
-              <meshStandardMaterial color="#475569" roughness={0.4} metalness={0.2} />
+              <meshStandardMaterial color="#475569" roughness={0.3} metalness={0.3} />
             </mesh>
           </group>
         ))}
@@ -684,14 +708,17 @@ export const S = (
         <Canvas>
           <RealStage
             {...SUN}
-            zenith="#071b3e"
-            horizon="#2563eb"
-            skyBright={0.95}
-            env={0.5}
+            zenith="#092552"
+            horizon="#2b7fff"
+            skyBright={1.7}
+            env={1.05}
+            fog={["#1d4ed8", 90, 420]}
             center={center}
             span={span}
             far={1400}
           />
+          <hemisphereLight args={["#93c5fd", "#fdba74", 0.9]} />
+          <directionalLight position={[10, -14, -10]} intensity={0.7} />
           <CameraRig {...cam} start={Math.max(0, start - 6)} end={end} punches={punches} />
           <World />
         </Canvas>
