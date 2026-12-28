@@ -1,4 +1,4 @@
-name: Render airplane-wing-curve (full quality)
+name: Render elevator-safety-brake (full quality)
 
 on:
   workflow_dispatch:
@@ -25,12 +25,12 @@ jobs:
         run: npx remotion browser ensure
       - name: Render chunk ${{ matrix.chunk }}
         run: |
-          START=$(( ${{ matrix.chunk }} * 155 ))
-          END=$(( START + 154 ))
-          if [ "$END" -gt 1144 ]; then END=1144; fi
+          START=$(( ${{ matrix.chunk }} * 132 ))
+          END=$(( START + 131 ))
+          if [ "$END" -gt 1051 ]; then END=1051; fi
           echo "Rendering frames $START-$END"
           mkdir -p out
-          npx remotion render Short-airplane-wing-curve out/chunk-$(printf '%02d' ${{ matrix.chunk }}).mp4 \
+          npx remotion render Short-elevator-safety-brake out/chunk-$(printf '%02d' ${{ matrix.chunk }}).mp4 \
             --frames=$START-$END \
             --gl=swangle \
             --concurrency=4 \
@@ -58,31 +58,29 @@ jobs:
           pattern: chunk-*
           path: chunks
           merge-multiple: true
-      - name: Concat, mux voice, burn subtitles
+      - name: Concat, mux voice + music, burn subtitles
         run: |
           ls -la chunks
           for f in $(ls chunks/chunk-*.mp4 | sort); do echo "file '$PWD/$f'"; done > list.txt
           cat list.txt
           ffmpeg -y -f concat -safe 0 -i list.txt -c copy joined.mp4
           ffprobe -v error -show_entries format=duration -of csv=p=0 joined.mp4
-          # Full quality: voice from frame 0 padded to video length + karaoke subtitles
-          ffmpeg -y -i joined.mp4 -i public/airplane-wing-curve/voice.wav \
-            -filter_complex "[0:v]ass=subtitles.ass[v];[1:a]apad[a]" \
-            -map "[v]" -map "[a]" -shortest \
+          ffmpeg -y -i joined.mp4 -i public/elevator-safety-brake/voice.wav -stream_loop -1 -i public/sfx/music-bed.wav \
+            -filter_complex "[0:v]ass=subtitles-elevator.ass[v];[1:a]apad[voice];[2:a]volume=0.10[music];[voice][music]amix=inputs=2:duration=first:dropout_transition=0[a]" \
+            -map "[v]" -map "[a]" -t 35.07 \
             -c:v libx264 -crf 19 -preset medium -pix_fmt yuv420p \
             -c:a aac -b:a 192k -movflags +faststart \
-            airplane-wing-curve-v4-github.mp4
-          # Light upload version
-          ffmpeg -y -i airplane-wing-curve-v4-github.mp4 \
+            elevator-safety-brake-github.mp4
+          ffmpeg -y -i elevator-safety-brake-github.mp4 \
             -c:v libx264 -crf 25 -preset medium -pix_fmt yuv420p \
             -c:a copy -movflags +faststart \
-            airplane-wing-curve-v4-github-light.mp4
-          ls -lh airplane-wing-curve-v4-github*.mp4
-          ffprobe -v error -show_entries stream=width,height,r_frame_rate -show_entries format=duration,size -of default=noprint_wrappers=1 airplane-wing-curve-v4-github.mp4
+            elevator-safety-brake-github-light.mp4
+          ls -lh elevator-safety-brake-github*.mp4
+          ffprobe -v error -show_entries stream=width,height,r_frame_rate -show_entries format=duration,size -of default=noprint_wrappers=1 elevator-safety-brake-github.mp4
       - uses: actions/upload-artifact@v4
         with:
-          name: airplane-wing-curve-v4-final
+          name: elevator-safety-brake-final
           path: |
-            airplane-wing-curve-v4-github.mp4
-            airplane-wing-curve-v4-github-light.mp4
+            elevator-safety-brake-github.mp4
+            elevator-safety-brake-github-light.mp4
           retention-days: 7
