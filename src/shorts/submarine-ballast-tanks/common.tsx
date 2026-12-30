@@ -274,8 +274,8 @@ const SeaEnvironment: React.FC<{ f: number; subY: number }> = ({ f, subY }) => {
         </group>
       ))}
 
-      {[-7.5, -6.2, 6.4, 7.8].map((sx, i) => (
-        <group key={i} position={[sx, -8.6, -1 + (i % 2) * 2]}>
+      {[-5.6, -4.6, 4.8, 5.9].map((sx, i) => (
+        <group key={i} position={[sx, -7.6, 0.5 + (i % 2) * 1.5]}>
           {[0, 0.45, -0.45].map((dx, j) => (
             <mesh key={j} position={[dx, 1.1 + j * 0.35, 0]} rotation={[0, 0, Math.sin(f * 0.05 + i + j) * 0.14]}>
               <coneGeometry args={[0.22, 2.6 + j * 0.7, 8]} />
@@ -625,11 +625,11 @@ export const World: React.FC = () => {
 
               <group position={[0, tankH / 2 + 0.05, 0]}>
                 <mesh position={[0, 0.1, 0]}>
-                  <cylinderGeometry args={[0.13, 0.13, 0.2, 16]} />
+                  <cylinderGeometry args={[0.17, 0.17, 0.22, 16]} />
                   <meshStandardMaterial color="#334155" metalness={0.6} roughness={0.3} />
                 </mesh>
                 <mesh position={[0, 0.22 + ventLift, 0]}>
-                  <cylinderGeometry args={[0.19, 0.19, 0.06, 16]} />
+                  <cylinderGeometry args={[0.27, 0.27, 0.08, 16]} />
                   <meshStandardMaterial
                     color="#f59e0b"
                     emissive="#d97706"
