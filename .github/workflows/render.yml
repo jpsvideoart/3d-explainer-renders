@@ -1,4 +1,4 @@
-name: Render elevator-safety-brake (full quality)
+name: Render submarine-ballast-tanks (full quality)
 
 on:
   workflow_dispatch:
@@ -25,12 +25,12 @@ jobs:
         run: npx remotion browser ensure
       - name: Render chunk ${{ matrix.chunk }}
         run: |
-          START=$(( ${{ matrix.chunk }} * 132 ))
-          END=$(( START + 131 ))
-          if [ "$END" -gt 1051 ]; then END=1051; fi
+          START=$(( ${{ matrix.chunk }} * 137 ))
+          END=$(( START + 136 ))
+          if [ "$END" -gt 1091 ]; then END=1091; fi
           echo "Rendering frames $START-$END"
           mkdir -p out
-          npx remotion render Short-elevator-safety-brake out/chunk-$(printf '%02d' ${{ matrix.chunk }}).mp4 \
+          npx remotion render Short-submarine-ballast-tanks out/chunk-$(printf '%02d' ${{ matrix.chunk }}).mp4 \
             --frames=$START-$END \
             --gl=swangle \
             --concurrency=4 \
@@ -65,22 +65,22 @@ jobs:
           cat list.txt
           ffmpeg -y -f concat -safe 0 -i list.txt -c copy joined.mp4
           ffprobe -v error -show_entries format=duration -of csv=p=0 joined.mp4
-          ffmpeg -y -i joined.mp4 -i public/elevator-safety-brake/voice.wav -stream_loop -1 -i public/sfx/music-bed.wav \
-            -filter_complex "[0:v]ass=subtitles-elevator.ass[v];[1:a]apad[voice];[2:a]volume=0.10[music];[voice][music]amix=inputs=2:duration=first:dropout_transition=0[a]" \
-            -map "[v]" -map "[a]" -t 35.07 \
+          ffmpeg -y -i joined.mp4 -i public/submarine-ballast-tanks/voice.wav -stream_loop -1 -i public/sfx/music-bed.wav \
+            -filter_complex "[0:v]ass=subtitles-submarine.ass[v];[1:a]apad[voice];[2:a]volume=0.09[music];[voice][music]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]" \
+            -map "[v]" -map "[a]" -t 36.4 \
             -c:v libx264 -crf 19 -preset medium -pix_fmt yuv420p \
             -c:a aac -b:a 192k -movflags +faststart \
-            elevator-safety-brake-github.mp4
-          ffmpeg -y -i elevator-safety-brake-github.mp4 \
+            submarine-ballast-tanks-github.mp4
+          ffmpeg -y -i submarine-ballast-tanks-github.mp4 \
             -c:v libx264 -crf 25 -preset medium -pix_fmt yuv420p \
             -c:a copy -movflags +faststart \
-            elevator-safety-brake-github-light.mp4
-          ls -lh elevator-safety-brake-github*.mp4
-          ffprobe -v error -show_entries stream=width,height,r_frame_rate -show_entries format=duration,size -of default=noprint_wrappers=1 elevator-safety-brake-github.mp4
+            submarine-ballast-tanks-github-light.mp4
+          ls -lh submarine-ballast-tanks-github*.mp4
+          ffprobe -v error -show_entries stream=width,height,r_frame_rate -show_entries format=duration,size -of default=noprint_wrappers=1 submarine-ballast-tanks-github.mp4
       - uses: actions/upload-artifact@v4
         with:
-          name: elevator-safety-brake-final
+          name: submarine-ballast-tanks-final
           path: |
-            elevator-safety-brake-github.mp4
-            elevator-safety-brake-github-light.mp4
+            submarine-ballast-tanks-github.mp4
+            submarine-ballast-tanks-github-light.mp4
           retention-days: 7

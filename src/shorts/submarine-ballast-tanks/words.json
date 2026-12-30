@@ -1,0 +1,552 @@
+[
+ {
+  "text": "This",
+  "startMs": 460,
+  "endMs": 960
+ },
+ {
+  "text": "submarine",
+  "startMs": 960,
+  "endMs": 1240
+ },
+ {
+  "text": "is",
+  "startMs": 1240,
+  "endMs": 1500
+ },
+ {
+  "text": "about",
+  "startMs": 1500,
+  "endMs": 1680
+ },
+ {
+  "text": "to",
+  "startMs": 1680,
+  "endMs": 2040
+ },
+ {
+  "text": "sink",
+  "startMs": 2040,
+  "endMs": 2500
+ },
+ {
+  "text": "on",
+  "startMs": 2500,
+  "endMs": 3040
+ },
+ {
+  "text": "purpose,",
+  "startMs": 3040,
+  "endMs": 3240
+ },
+ {
+  "text": "and",
+  "startMs": 3600,
+  "endMs": 4060
+ },
+ {
+  "text": "nobody",
+  "startMs": 4060,
+  "endMs": 4320
+ },
+ {
+  "text": "is",
+  "startMs": 4320,
+  "endMs": 4500
+ },
+ {
+  "text": "pulling",
+  "startMs": 4500,
+  "endMs": 4700
+ },
+ {
+  "text": "it",
+  "startMs": 4700,
+  "endMs": 4960
+ },
+ {
+  "text": "down.",
+  "startMs": 4960,
+  "endMs": 5040
+ },
+ {
+  "text": "It",
+  "startMs": 5520,
+  "endMs": 5840
+ },
+ {
+  "text": "sinks",
+  "startMs": 5840,
+  "endMs": 6120
+ },
+ {
+  "text": "by",
+  "startMs": 6120,
+  "endMs": 6400
+ },
+ {
+  "text": "making",
+  "startMs": 6400,
+  "endMs": 6760
+ },
+ {
+  "text": "itself",
+  "startMs": 6760,
+  "endMs": 7360
+ },
+ {
+  "text": "heavier.",
+  "startMs": 7360,
+  "endMs": 7440
+ },
+ {
+  "text": "Around",
+  "startMs": 8160,
+  "endMs": 8400
+ },
+ {
+  "text": "its",
+  "startMs": 8400,
+  "endMs": 8580
+ },
+ {
+  "text": "hull",
+  "startMs": 8580,
+  "endMs": 8840
+ },
+ {
+  "text": "sit",
+  "startMs": 8840,
+  "endMs": 9220
+ },
+ {
+  "text": "main",
+  "startMs": 9220,
+  "endMs": 9560
+ },
+ {
+  "text": "ballast",
+  "startMs": 9560,
+  "endMs": 10000
+ },
+ {
+  "text": "tanks",
+  "startMs": 10000,
+  "endMs": 10380
+ },
+ {
+  "text": "full",
+  "startMs": 10380,
+  "endMs": 10540
+ },
+ {
+  "text": "of",
+  "startMs": 10540,
+  "endMs": 10720
+ },
+ {
+  "text": "air,",
+  "startMs": 10740,
+  "endMs": 10900
+ },
+ {
+  "text": "and",
+  "startMs": 11160,
+  "endMs": 11320
+ },
+ {
+  "text": "that",
+  "startMs": 11320,
+  "endMs": 11680
+ },
+ {
+  "text": "trapped",
+  "startMs": 11680,
+  "endMs": 11880
+ },
+ {
+  "text": "air",
+  "startMs": 11880,
+  "endMs": 12060
+ },
+ {
+  "text": "is",
+  "startMs": 12060,
+  "endMs": 12200
+ },
+ {
+  "text": "what",
+  "startMs": 12200,
+  "endMs": 12380
+ },
+ {
+  "text": "keeps",
+  "startMs": 12380,
+  "endMs": 12560
+ },
+ {
+  "text": "it",
+  "startMs": 12560,
+  "endMs": 12940
+ },
+ {
+  "text": "floating.",
+  "startMs": 12940,
+  "endMs": 13080
+ },
+ {
+  "text": "To",
+  "startMs": 13560,
+  "endMs": 13900
+ },
+ {
+  "text": "dive,",
+  "startMs": 13900,
+  "endMs": 14240
+ },
+ {
+  "text": "vents",
+  "startMs": 14420,
+  "endMs": 14640
+ },
+ {
+  "text": "on",
+  "startMs": 14640,
+  "endMs": 14900
+ },
+ {
+  "text": "top",
+  "startMs": 14900,
+  "endMs": 15020
+ },
+ {
+  "text": "of",
+  "startMs": 15020,
+  "endMs": 15140
+ },
+ {
+  "text": "the",
+  "startMs": 15140,
+  "endMs": 15320
+ },
+ {
+  "text": "tanks",
+  "startMs": 15320,
+  "endMs": 15700
+ },
+ {
+  "text": "open.",
+  "startMs": 15700,
+  "endMs": 15780
+ },
+ {
+  "text": "Air",
+  "startMs": 16300,
+  "endMs": 16740
+ },
+ {
+  "text": "rushes",
+  "startMs": 16740,
+  "endMs": 17040
+ },
+ {
+  "text": "out,",
+  "startMs": 17040,
+  "endMs": 17380
+ },
+ {
+  "text": "seawater",
+  "startMs": 17480,
+  "endMs": 18140
+ },
+ {
+  "text": "floods",
+  "startMs": 18140,
+  "endMs": 18400
+ },
+ {
+  "text": "in",
+  "startMs": 18400,
+  "endMs": 18580
+ },
+ {
+  "text": "through",
+  "startMs": 18580,
+  "endMs": 18900
+ },
+ {
+  "text": "openings",
+  "startMs": 18900,
+  "endMs": 19280
+ },
+ {
+  "text": "underneath,",
+  "startMs": 19280,
+  "endMs": 19360
+ },
+ {
+  "text": "and",
+  "startMs": 19800,
+  "endMs": 20120
+ },
+ {
+  "text": "now",
+  "startMs": 20120,
+  "endMs": 20360
+ },
+ {
+  "text": "the",
+  "startMs": 20360,
+  "endMs": 20780
+ },
+ {
+  "text": "submarine",
+  "startMs": 20780,
+  "endMs": 21000
+ },
+ {
+  "text": "weighs",
+  "startMs": 21000,
+  "endMs": 21380
+ },
+ {
+  "text": "more",
+  "startMs": 21380,
+  "endMs": 21580
+ },
+ {
+  "text": "than",
+  "startMs": 21580,
+  "endMs": 21700
+ },
+ {
+  "text": "the",
+  "startMs": 21700,
+  "endMs": 21960
+ },
+ {
+  "text": "water",
+  "startMs": 21960,
+  "endMs": 22080
+ },
+ {
+  "text": "it",
+  "startMs": 22080,
+  "endMs": 22280
+ },
+ {
+  "text": "pushes",
+  "startMs": 22280,
+  "endMs": 22700
+ },
+ {
+  "text": "aside,",
+  "startMs": 22720,
+  "endMs": 22880
+ },
+ {
+  "text": "so",
+  "startMs": 23100,
+  "endMs": 23440
+ },
+ {
+  "text": "down",
+  "startMs": 23440,
+  "endMs": 23600
+ },
+ {
+  "text": "it",
+  "startMs": 23600,
+  "endMs": 23960
+ },
+ {
+  "text": "goes.",
+  "startMs": 23960,
+  "endMs": 24100
+ },
+ {
+  "text": "Underwater,",
+  "startMs": 24720,
+  "endMs": 25300
+ },
+ {
+  "text": "smaller",
+  "startMs": 25620,
+  "endMs": 25920
+ },
+ {
+  "text": "trim",
+  "startMs": 25920,
+  "endMs": 26200
+ },
+ {
+  "text": "tanks",
+  "startMs": 26200,
+  "endMs": 26580
+ },
+ {
+  "text": "balance",
+  "startMs": 26580,
+  "endMs": 26840
+ },
+ {
+  "text": "it",
+  "startMs": 26840,
+  "endMs": 26960
+ },
+ {
+  "text": "to",
+  "startMs": 26960,
+  "endMs": 27180
+ },
+ {
+  "text": "hover,",
+  "startMs": 27180,
+  "endMs": 27520
+ },
+ {
+  "text": "and",
+  "startMs": 27640,
+  "endMs": 27780
+ },
+ {
+  "text": "its",
+  "startMs": 27780,
+  "endMs": 28180
+ },
+ {
+  "text": "diving",
+  "startMs": 28180,
+  "endMs": 28520
+ },
+ {
+  "text": "planes",
+  "startMs": 28520,
+  "endMs": 28860
+ },
+ {
+  "text": "steer",
+  "startMs": 28860,
+  "endMs": 28980
+ },
+ {
+  "text": "it",
+  "startMs": 28980,
+  "endMs": 29100
+ },
+ {
+  "text": "like",
+  "startMs": 29120,
+  "endMs": 29340
+ },
+ {
+  "text": "wings!",
+  "startMs": 29480,
+  "endMs": 30000
+ },
+ {
+  "text": "To",
+  "startMs": 30160,
+  "endMs": 30340
+ },
+ {
+  "text": "come",
+  "startMs": 30340,
+  "endMs": 30540
+ },
+ {
+  "text": "back",
+  "startMs": 30540,
+  "endMs": 30740
+ },
+ {
+  "text": "up,",
+  "startMs": 30740,
+  "endMs": 30900
+ },
+ {
+  "text": "high",
+  "startMs": 31120,
+  "endMs": 31360
+ },
+ {
+  "text": "pressure",
+  "startMs": 31360,
+  "endMs": 31680
+ },
+ {
+  "text": "air",
+  "startMs": 31680,
+  "endMs": 32100
+ },
+ {
+  "text": "blasts",
+  "startMs": 32100,
+  "endMs": 32400
+ },
+ {
+  "text": "the",
+  "startMs": 32400,
+  "endMs": 32580
+ },
+ {
+  "text": "water",
+  "startMs": 32580,
+  "endMs": 32760
+ },
+ {
+  "text": "out",
+  "startMs": 32760,
+  "endMs": 32820
+ },
+ {
+  "text": "of",
+  "startMs": 32820,
+  "endMs": 32920
+ },
+ {
+  "text": "the",
+  "startMs": 32920,
+  "endMs": 33140
+ },
+ {
+  "text": "tanks,",
+  "startMs": 33140,
+  "endMs": 33380
+ },
+ {
+  "text": "and",
+  "startMs": 33560,
+  "endMs": 33800
+ },
+ {
+  "text": "buoyancy",
+  "startMs": 33800,
+  "endMs": 34440
+ },
+ {
+  "text": "lifts",
+  "startMs": 34440,
+  "endMs": 34500
+ },
+ {
+  "text": "it",
+  "startMs": 34620,
+  "endMs": 34720
+ },
+ {
+  "text": "to",
+  "startMs": 34720,
+  "endMs": 34840
+ },
+ {
+  "text": "the",
+  "startMs": 34840,
+  "endMs": 35140
+ },
+ {
+  "text": "surface!",
+  "startMs": 35140,
+  "endMs": 35340
+ }
+]
