@@ -592,14 +592,14 @@ export const World: React.FC = () => {
 
       {/* Inward Cable Pull Horizontal Arrows (w61-w68) */}
       <Arrow3D
-        position={[-4.9, 2.7, 2.7]}
+        position={[-3.1, 3.15, 2.2]}
         rotation={[0, 0, -Math.PI / 2]}
         scale={2.0}
         color="#ff2200"
         opacity={hInward}
       />
       <Arrow3D
-        position={[4.9, 2.7, 2.7]}
+        position={[3.1, 3.15, 2.2]}
         rotation={[0, 0, Math.PI / 2]}
         scale={2.0}
         color="#ff2200"
