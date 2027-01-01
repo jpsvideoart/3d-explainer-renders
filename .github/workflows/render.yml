@@ -1,4 +1,4 @@
-name: Render suspension-bridge (full quality)
+name: Render canal-lock (full quality)
 
 on:
   workflow_dispatch:
@@ -25,12 +25,12 @@ jobs:
         run: npx remotion browser ensure
       - name: Render chunk ${{ matrix.chunk }}
         run: |
-          START=$(( ${{ matrix.chunk }} * 137 ))
-          END=$(( START + 136 ))
-          if [ "$END" -gt 1094 ]; then END=1094; fi
+          START=$(( ${{ matrix.chunk }} * 128 ))
+          END=$(( START + 127 ))
+          if [ "$END" -gt 1019 ]; then END=1019; fi
           echo "Rendering frames $START-$END"
           mkdir -p out
-          npx remotion render Short-suspension-bridge out/chunk-$(printf '%02d' ${{ matrix.chunk }}).mp4 \
+          npx remotion render Short-canal-lock out/chunk-$(printf '%02d' ${{ matrix.chunk }}).mp4 \
             --frames=$START-$END \
             --gl=swangle \
             --concurrency=4 \
@@ -65,22 +65,22 @@ jobs:
           cat list.txt
           ffmpeg -y -f concat -safe 0 -i list.txt -c copy joined.mp4
           ffprobe -v error -show_entries format=duration -of csv=p=0 joined.mp4
-          ffmpeg -y -i joined.mp4 -i public/suspension-bridge/voice.wav -stream_loop -1 -i public/sfx/music-bed.wav \
-            -filter_complex "[0:v]ass=subtitles-suspension.ass[v];[1:a]apad[voice];[2:a]volume=0.09[music];[voice][music]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]" \
-            -map "[v]" -map "[a]" -t 36.5 \
+          ffmpeg -y -i joined.mp4 -i public/canal-lock/voice.wav -stream_loop -1 -i public/sfx/music-bed.wav \
+            -filter_complex "[0:v]ass=subtitles-canal.ass[v];[1:a]apad[voice];[2:a]volume=0.09[music];[voice][music]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]" \
+            -map "[v]" -map "[a]" -t 34.0 \
             -c:v libx264 -crf 19 -preset medium -pix_fmt yuv420p \
             -c:a aac -b:a 192k -movflags +faststart \
-            suspension-bridge-github.mp4
-          ffmpeg -y -i suspension-bridge-github.mp4 \
+            canal-lock-github.mp4
+          ffmpeg -y -i canal-lock-github.mp4 \
             -c:v libx264 -crf 25 -preset medium -pix_fmt yuv420p \
             -c:a copy -movflags +faststart \
-            suspension-bridge-github-light.mp4
-          ls -lh suspension-bridge-github*.mp4
-          ffprobe -v error -show_entries stream=width,height,r_frame_rate -show_entries format=duration,size -of default=noprint_wrappers=1 suspension-bridge-github.mp4
+            canal-lock-github-light.mp4
+          ls -lh canal-lock-github*.mp4
+          ffprobe -v error -show_entries stream=width,height,r_frame_rate -show_entries format=duration,size -of default=noprint_wrappers=1 canal-lock-github.mp4
       - uses: actions/upload-artifact@v4
         with:
-          name: suspension-bridge-final
+          name: canal-lock-final
           path: |
-            suspension-bridge-github.mp4
-            suspension-bridge-github-light.mp4
+            canal-lock-github.mp4
+            canal-lock-github-light.mp4
           retention-days: 7
