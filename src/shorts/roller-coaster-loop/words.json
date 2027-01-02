@@ -1,0 +1,507 @@
+[
+ {
+  "text": "At",
+  "startMs": 420,
+  "endMs": 560
+ },
+ {
+  "text": "the",
+  "startMs": 560,
+  "endMs": 760
+ },
+ {
+  "text": "top",
+  "startMs": 760,
+  "endMs": 860
+ },
+ {
+  "text": "of",
+  "startMs": 860,
+  "endMs": 1020
+ },
+ {
+  "text": "this",
+  "startMs": 1020,
+  "endMs": 1280
+ },
+ {
+  "text": "loop,",
+  "startMs": 1280,
+  "endMs": 1700
+ },
+ {
+  "text": "gravity",
+  "startMs": 1800,
+  "endMs": 2060
+ },
+ {
+  "text": "is",
+  "startMs": 2060,
+  "endMs": 2280
+ },
+ {
+  "text": "pulling",
+  "startMs": 2280,
+  "endMs": 2520
+ },
+ {
+  "text": "the",
+  "startMs": 2520,
+  "endMs": 2720
+ },
+ {
+  "text": "train",
+  "startMs": 2720,
+  "endMs": 3140
+ },
+ {
+  "text": "straight",
+  "startMs": 3140,
+  "endMs": 3500
+ },
+ {
+  "text": "down.",
+  "startMs": 3500,
+  "endMs": 3600
+ },
+ {
+  "text": "So",
+  "startMs": 4040,
+  "endMs": 4320
+ },
+ {
+  "text": "why",
+  "startMs": 4320,
+  "endMs": 4500
+ },
+ {
+  "text": "doesn't",
+  "startMs": 4500,
+  "endMs": 4620
+ },
+ {
+  "text": "it",
+  "startMs": 4620,
+  "endMs": 4980
+ },
+ {
+  "text": "fall?",
+  "startMs": 4980,
+  "endMs": 5400
+ },
+ {
+  "text": "Speed",
+  "startMs": 5960,
+  "endMs": 6340
+ },
+ {
+  "text": "helps.",
+  "startMs": 6340,
+  "endMs": 6560
+ },
+ {
+  "text": "Moving",
+  "startMs": 6940,
+  "endMs": 7360
+ },
+ {
+  "text": "fast,",
+  "startMs": 7360,
+  "endMs": 7740
+ },
+ {
+  "text": "the",
+  "startMs": 7760,
+  "endMs": 7960
+ },
+ {
+  "text": "train",
+  "startMs": 7960,
+  "endMs": 8380
+ },
+ {
+  "text": "presses",
+  "startMs": 8380,
+  "endMs": 8640
+ },
+ {
+  "text": "into",
+  "startMs": 8640,
+  "endMs": 8860
+ },
+ {
+  "text": "the",
+  "startMs": 8860,
+  "endMs": 9020
+ },
+ {
+  "text": "curved",
+  "startMs": 9020,
+  "endMs": 9360
+ },
+ {
+  "text": "track,",
+  "startMs": 9360,
+  "endMs": 9620
+ },
+ {
+  "text": "and",
+  "startMs": 9680,
+  "endMs": 9780
+ },
+ {
+  "text": "the",
+  "startMs": 9780,
+  "endMs": 10040
+ },
+ {
+  "text": "track",
+  "startMs": 10040,
+  "endMs": 10300
+ },
+ {
+  "text": "pushes",
+  "startMs": 10300,
+  "endMs": 10520
+ },
+ {
+  "text": "it",
+  "startMs": 10520,
+  "endMs": 10840
+ },
+ {
+  "text": "around",
+  "startMs": 10840,
+  "endMs": 11020
+ },
+ {
+  "text": "the",
+  "startMs": 11020,
+  "endMs": 11240
+ },
+ {
+  "text": "loop.",
+  "startMs": 11240,
+  "endMs": 11400
+ },
+ {
+  "text": "But",
+  "startMs": 11780,
+  "endMs": 12120
+ },
+ {
+  "text": "that",
+  "startMs": 12120,
+  "endMs": 12380
+ },
+ {
+  "text": "is",
+  "startMs": 12380,
+  "endMs": 12840
+ },
+ {
+  "text": "not",
+  "startMs": 12840,
+  "endMs": 13040
+ },
+ {
+  "text": "the",
+  "startMs": 13040,
+  "endMs": 13240
+ },
+ {
+  "text": "whole",
+  "startMs": 13240,
+  "endMs": 13500
+ },
+ {
+  "text": "secret.",
+  "startMs": 13500,
+  "endMs": 13900
+ },
+ {
+  "text": "Look",
+  "startMs": 14260,
+  "endMs": 14740
+ },
+ {
+  "text": "closer.",
+  "startMs": 14740,
+  "endMs": 15100
+ },
+ {
+  "text": "Each",
+  "startMs": 15560,
+  "endMs": 15800
+ },
+ {
+  "text": "car",
+  "startMs": 15800,
+  "endMs": 16260
+ },
+ {
+  "text": "wraps",
+  "startMs": 16260,
+  "endMs": 16540
+ },
+ {
+  "text": "around",
+  "startMs": 16540,
+  "endMs": 16680
+ },
+ {
+  "text": "the",
+  "startMs": 16680,
+  "endMs": 16880
+ },
+ {
+  "text": "rail",
+  "startMs": 16880,
+  "endMs": 17060
+ },
+ {
+  "text": "with",
+  "startMs": 17060,
+  "endMs": 17360
+ },
+ {
+  "text": "three",
+  "startMs": 17360,
+  "endMs": 17600
+ },
+ {
+  "text": "sets",
+  "startMs": 17600,
+  "endMs": 17760
+ },
+ {
+  "text": "of",
+  "startMs": 17760,
+  "endMs": 18020
+ },
+ {
+  "text": "wheels.",
+  "startMs": 18020,
+  "endMs": 18300
+ },
+ {
+  "text": "Road",
+  "startMs": 18800,
+  "endMs": 19040
+ },
+ {
+  "text": "wheels",
+  "startMs": 19040,
+  "endMs": 19320
+ },
+ {
+  "text": "roll",
+  "startMs": 19320,
+  "endMs": 19500
+ },
+ {
+  "text": "on",
+  "startMs": 19500,
+  "endMs": 19720
+ },
+ {
+  "text": "top",
+  "startMs": 19720,
+  "endMs": 19980
+ },
+ {
+  "text": "and",
+  "startMs": 19980,
+  "endMs": 20160
+ },
+ {
+  "text": "carry",
+  "startMs": 20160,
+  "endMs": 20360
+ },
+ {
+  "text": "the",
+  "startMs": 20360,
+  "endMs": 20520
+ },
+ {
+  "text": "weight.",
+  "startMs": 20520,
+  "endMs": 20800
+ },
+ {
+  "text": "Guide",
+  "startMs": 21280,
+  "endMs": 21560
+ },
+ {
+  "text": "wheels",
+  "startMs": 21560,
+  "endMs": 21840
+ },
+ {
+  "text": "press",
+  "startMs": 21840,
+  "endMs": 22060
+ },
+ {
+  "text": "the",
+  "startMs": 22060,
+  "endMs": 22320
+ },
+ {
+  "text": "sides",
+  "startMs": 22320,
+  "endMs": 22560
+ },
+ {
+  "text": "and",
+  "startMs": 22560,
+  "endMs": 22900
+ },
+ {
+  "text": "steer.",
+  "startMs": 22900,
+  "endMs": 23200
+ },
+ {
+  "text": "And",
+  "startMs": 23500,
+  "endMs": 23740
+ },
+ {
+  "text": "up-stop",
+  "startMs": 23740,
+  "endMs": 24280
+ },
+ {
+  "text": "wheels",
+  "startMs": 24280,
+  "endMs": 24500
+ },
+ {
+  "text": "run",
+  "startMs": 24500,
+  "endMs": 25080
+ },
+ {
+  "text": "underneath",
+  "startMs": 25080,
+  "endMs": 25160
+ },
+ {
+  "text": "the",
+  "startMs": 25320,
+  "endMs": 25480
+ },
+ {
+  "text": "rail.",
+  "startMs": 25480,
+  "endMs": 25920
+ },
+ {
+  "text": "So",
+  "startMs": 26040,
+  "endMs": 26340
+ },
+ {
+  "text": "even",
+  "startMs": 26340,
+  "endMs": 26760
+ },
+ {
+  "text": "upside",
+  "startMs": 26760,
+  "endMs": 27100
+ },
+ {
+  "text": "down,",
+  "startMs": 27100,
+  "endMs": 27260
+ },
+ {
+  "text": "the",
+  "startMs": 27400,
+  "endMs": 27640
+ },
+ {
+  "text": "train",
+  "startMs": 27640,
+  "endMs": 27840
+ },
+ {
+  "text": "is",
+  "startMs": 27840,
+  "endMs": 28100
+ },
+ {
+  "text": "not",
+  "startMs": 28100,
+  "endMs": 28620
+ },
+ {
+  "text": "balancing.",
+  "startMs": 28620,
+  "endMs": 29080
+ },
+ {
+  "text": "It",
+  "startMs": 29240,
+  "endMs": 29340
+ },
+ {
+  "text": "is",
+  "startMs": 29340,
+  "endMs": 29740
+ },
+ {
+  "text": "locked",
+  "startMs": 29740,
+  "endMs": 30040
+ },
+ {
+  "text": "onto",
+  "startMs": 30040,
+  "endMs": 30220
+ },
+ {
+  "text": "the",
+  "startMs": 30220,
+  "endMs": 30420
+ },
+ {
+  "text": "track",
+  "startMs": 30440,
+  "endMs": 30520
+ },
+ {
+  "text": "from",
+  "startMs": 30620,
+  "endMs": 30960
+ },
+ {
+  "text": "above,",
+  "startMs": 30960,
+  "endMs": 31220
+ },
+ {
+  "text": "below,",
+  "startMs": 31520,
+  "endMs": 31720
+ },
+ {
+  "text": "and",
+  "startMs": 31820,
+  "endMs": 32060
+ },
+ {
+  "text": "both",
+  "startMs": 32060,
+  "endMs": 32420
+ },
+ {
+  "text": "sides.",
+  "startMs": 32420,
+  "endMs": 32600
+ }
+]
